@@ -18,7 +18,7 @@ export const precios = {
   joyeria: {
     tallerDeUnDia: '280.000 por persona, o 500.000 para dos',
     cursoTrimestral: 'El valor se acuerda con cada estudiante',
-    claseIndividual: 'De tres a cuatro horas, 280.000',
+    claseIndividual: 'De tres horas a tres horas y media, 280.000',
   },
   yoga: {
     clasesuelta: '25.000',
