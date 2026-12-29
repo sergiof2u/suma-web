@@ -16,7 +16,7 @@ El trabajo se orienta a explorar la plasticidad del metal, las pátinas, la colo
 
 ## Formatos
 
-**Talleres de un día.** Una jornada de tres a cuatro horas alrededor de la mesa de trabajo. Se entra sin saber nada y se sale con una pieza terminada. {{joyeria.tallerDeUnDia}}.
+**Talleres de un día.** Una jornada de tres horas a tres horas y media alrededor de la mesa de trabajo. Se entra sin saber nada y se sale con una pieza terminada. {{joyeria.tallerDeUnDia}}.
 
 **Cursos trimestrales.** Para quien quiere aprender el oficio con continuidad y construir criterio con el tiempo. {{joyeria.cursoTrimestral}}.
 
